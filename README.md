@@ -78,7 +78,7 @@ Sitegeist:
       'image/gif':
         enabled: false
 
-      'image/svg':
+      'image/svg+xml':
         enabled: false
 ```
 
